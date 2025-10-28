@@ -3,10 +3,10 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "build": "prisma generate && prisma migrate deploy && next build",
-    "dev": "next dev",
+    "build": "node init && prisma generate && prisma migrate deploy && next build",
+    "dev": "node init && next dev",
     "lint": "next lint",
-    "start": "next start",
+    "start": "node init && next start",
     "postinstall": "prisma generate"
   },
   "dependencies": {
